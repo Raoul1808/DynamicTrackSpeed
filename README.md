@@ -1,3 +1,5 @@
+### This repository is moved to [codeberg](https://codeberg.org/Raoul1808/DynamicTrackSpeed)
+
 # Dynamic Track Speed
 
 Scroll Velocities in SRXD. Finally!
